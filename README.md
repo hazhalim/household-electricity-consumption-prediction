@@ -1,1 +1,1 @@
-# household-electricity-consumption-prediction
+# Household Electricity Consumption Prediction Model
